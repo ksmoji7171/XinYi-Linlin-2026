@@ -1,0 +1,339 @@
+[
+  {
+    "seq": 1,
+    "bvid": "BV14niCBsEm8",
+    "status": "clean",
+    "intervals": [
+      [
+        2620.2,
+        2729.5
+      ]
+    ],
+    "segments_kept": 1731,
+    "segments_removed": 63,
+    "chars_clean": 22544,
+    "path": "work\\transcripts_clean_txt\\01_BV14niCBsEm8.txt"
+  },
+  {
+    "seq": 2,
+    "bvid": "BV1w4zNBmEAg",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 1691,
+    "segments_removed": 0,
+    "chars_clean": 24888,
+    "path": "work\\transcripts_clean_txt\\02_BV1w4zNBmEAg.txt"
+  },
+  {
+    "seq": 3,
+    "bvid": "BV19SFUzVEha",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 161,
+    "segments_removed": 0,
+    "chars_clean": 2589,
+    "path": "work\\transcripts_clean_txt\\03_BV19SFUzVEha.txt"
+  },
+  {
+    "seq": 4,
+    "bvid": "BV1aUfbBJE9S",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 1488,
+    "segments_removed": 0,
+    "chars_clean": 20382,
+    "path": "work\\transcripts_clean_txt\\04_BV1aUfbBJE9S.txt"
+  },
+  {
+    "seq": 5,
+    "bvid": "BV1wJPYzWEup",
+    "status": "clean",
+    "intervals": [
+      [
+        1345.6,
+        1482.0
+      ]
+    ],
+    "segments_kept": 1538,
+    "segments_removed": 79,
+    "chars_clean": 16002,
+    "path": "work\\transcripts_clean_txt\\05_BV1wJPYzWEup.txt"
+  },
+  {
+    "seq": 6,
+    "bvid": "BV1nRckzzEcU",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 854,
+    "segments_removed": 0,
+    "chars_clean": 12668,
+    "path": "work\\transcripts_clean_txt\\06_BV1nRckzzEcU.txt"
+  },
+  {
+    "seq": 7,
+    "bvid": "BV1Y1QBBoED5",
+    "status": "clean",
+    "intervals": [
+      [
+        2203.5,
+        2314.4
+      ]
+    ],
+    "segments_kept": 1408,
+    "segments_removed": 56,
+    "chars_clean": 21082,
+    "path": "work\\transcripts_clean_txt\\07_BV1Y1QBBoED5.txt"
+  },
+  {
+    "seq": 8,
+    "bvid": "BV1nBDsBwEQZ",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 1808,
+    "segments_removed": 0,
+    "chars_clean": 25271,
+    "path": "work\\transcripts_clean_txt\\08_BV1nBDsBwEQZ.txt"
+  },
+  {
+    "seq": 9,
+    "bvid": "BV1QMoxBwEnF",
+    "status": "clean",
+    "intervals": [
+      [
+        2187.74,
+        2313.8
+      ]
+    ],
+    "segments_kept": 2278,
+    "segments_removed": 103,
+    "chars_clean": 21056,
+    "path": "work\\transcripts_clean_txt\\09_BV1QMoxBwEnF.txt"
+  },
+  {
+    "seq": 10,
+    "bvid": "BV1HaR4BmEvR",
+    "status": "clean",
+    "intervals": [
+      [
+        2980.46,
+        3155.32
+      ]
+    ],
+    "segments_kept": 1895,
+    "segments_removed": 78,
+    "chars_clean": 24646,
+    "path": "work\\transcripts_clean_txt\\10_BV1HaR4BmEvR.txt"
+  },
+  {
+    "seq": 11,
+    "bvid": "BV18qLg6QEhr",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 786,
+    "segments_removed": 0,
+    "chars_clean": 16046,
+    "path": "work\\transcripts_clean_txt\\11_BV18qLg6QEhr.txt"
+  },
+  {
+    "seq": 12,
+    "bvid": "BV1wCVA6mEbZ",
+    "status": "clean",
+    "intervals": [
+      [
+        1961.2,
+        2144.24
+      ]
+    ],
+    "segments_kept": 1785,
+    "segments_removed": 104,
+    "chars_clean": 23392,
+    "path": "work\\transcripts_clean_txt\\12_BV1wCVA6mEbZ.txt"
+  },
+  {
+    "seq": 13,
+    "bvid": "BV1TnjB6FETz",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 106,
+    "segments_removed": 0,
+    "chars_clean": 2092,
+    "path": "work\\transcripts_clean_txt\\13_BV1TnjB6FETz.txt"
+  },
+  {
+    "seq": 14,
+    "bvid": "BV1fBM86TEL7",
+    "status": "clean",
+    "intervals": [
+      [
+        1453.4,
+        1592.4
+      ]
+    ],
+    "segments_kept": 1407,
+    "segments_removed": 85,
+    "chars_clean": 20071,
+    "path": "work\\transcripts_clean_txt\\14_BV1fBM86TEL7.txt"
+  },
+  {
+    "seq": 15,
+    "bvid": "BV17HgC65Eu5",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 2103,
+    "segments_removed": 0,
+    "chars_clean": 29338,
+    "path": "work\\transcripts_clean_txt\\15_BV17HgC65Eu5.txt"
+  },
+  {
+    "seq": 16,
+    "bvid": "BV1aXum6yEw5",
+    "status": "clean",
+    "intervals": [
+      [
+        2730.16,
+        2874.78
+      ]
+    ],
+    "segments_kept": 2023,
+    "segments_removed": 59,
+    "chars_clean": 29186,
+    "path": "work\\transcripts_clean_txt\\16_BV1aXum6yEw5.txt"
+  },
+  {
+    "seq": 17,
+    "bvid": "BV1BTtA6VERr",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 3181,
+    "segments_removed": 0,
+    "chars_clean": 32339,
+    "path": "work\\transcripts_clean_txt\\17_BV1BTtA6VERr.txt"
+  },
+  {
+    "seq": 18,
+    "bvid": "BV1F3tz6jENJ",
+    "status": "clean",
+    "intervals": [
+      [
+        2064.9,
+        2244.9
+      ]
+    ],
+    "segments_kept": 1376,
+    "segments_removed": 94,
+    "chars_clean": 20582,
+    "path": "work\\transcripts_clean_txt\\18_BV1F3tz6jENJ.txt"
+  },
+  {
+    "seq": 19,
+    "bvid": "BV1MBa36fETf",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 202,
+    "segments_removed": 0,
+    "chars_clean": 3545,
+    "path": "work\\transcripts_clean_txt\\19_BV1MBa36fETf.txt"
+  },
+  {
+    "seq": 20,
+    "bvid": "BV1Qvpd6KEBw",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 1422,
+    "segments_removed": 0,
+    "chars_clean": 20918,
+    "path": "work\\transcripts_clean_txt\\20_BV1Qvpd6KEBw.txt"
+  },
+  {
+    "seq": 21,
+    "bvid": "BV1TCpY6aEtf",
+    "status": "clean",
+    "intervals": [
+      [
+        416.9,
+        650.0
+      ]
+    ],
+    "segments_kept": 91,
+    "segments_removed": 66,
+    "chars_clean": 2708,
+    "path": "work\\transcripts_clean_txt\\21_BV1TCpY6aEtf.txt"
+  },
+  {
+    "seq": 22,
+    "bvid": "BV1cvnJ6CEgV",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 992,
+    "segments_removed": 0,
+    "chars_clean": 14059,
+    "path": "work\\transcripts_clean_txt\\22_BV1cvnJ6CEgV.txt"
+  },
+  {
+    "seq": 23,
+    "bvid": "BV1z2nc6pEFh",
+    "status": "excluded_full_ad",
+    "intervals": [
+      [
+        0.0,
+        422.279
+      ]
+    ],
+    "segments_kept": 0
+  },
+  {
+    "seq": 24,
+    "bvid": "BV1Buxw6NE22",
+    "status": "clean",
+    "intervals": [],
+    "segments_kept": 733,
+    "segments_removed": 0,
+    "chars_clean": 10948,
+    "path": "work\\transcripts_clean_txt\\24_BV1Buxw6NE22.txt"
+  },
+  {
+    "seq": 25,
+    "bvid": "BV1RLWg6LEEa",
+    "status": "clean",
+    "intervals": [
+      [
+        2248.56,
+        2367.8
+      ]
+    ],
+    "segments_kept": 1837,
+    "segments_removed": 63,
+    "chars_clean": 24803,
+    "path": "work\\transcripts_clean_txt\\25_BV1RLWg6LEEa.txt"
+  },
+  {
+    "seq": 26,
+    "bvid": "BV1kGyUzeEwP",
+    "status": "clean",
+    "intervals": [
+      [
+        2518.88,
+        2696.9
+      ]
+    ],
+    "segments_kept": 1916,
+    "segments_removed": 92,
+    "chars_clean": 25774,
+    "path": "work\\transcripts_clean_txt\\26_BV1kGyUzeEwP.txt"
+  },
+  {
+    "seq": 27,
+    "bvid": "BV1PVCyzsEut",
+    "status": "clean",
+    "intervals": [
+      [
+        2248.83,
+        2433.53
+      ]
+    ],
+    "segments_kept": 1952,
+    "segments_removed": 66,
+    "chars_clean": 24244,
+    "path": "work\\transcripts_clean_txt\\27_BV1PVCyzsEut.txt"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "policy": "仅保留广告外内容。interval 为原始转写片段时间（秒），左闭右开；full_ad 表示整条为商业广告。",
+  "items": {
+    "1": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2620.2, 2729.5]]},
+    "5": {"kind": "embedded", "label": "中段商品口播", "intervals": [[1345.6, 1482.0]]},
+    "7": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2203.5, 2314.4]]},
+    "9": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2187.74, 2313.8]]},
+    "10": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2980.46, 3155.32]]},
+    "12": {"kind": "embedded", "label": "中段商品口播", "intervals": [[1961.2, 2144.24]]},
+    "14": {"kind": "embedded", "label": "中段商品口播", "intervals": [[1453.4, 1592.4]]},
+    "16": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2730.16, 2874.78]]},
+    "18": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2064.9, 2244.9]]},
+    "21": {"kind": "embedded", "label": "后半段原生商品口播", "intervals": [[416.9, 650.0]]},
+    "23": {"kind": "full_ad", "label": "整条为商业广告", "intervals": [[0.0, 422.279]]}
+    ,"25": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2248.56, 2367.8]]}
+    ,"26": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2518.88, 2696.9]]}
+    ,"27": {"kind": "embedded", "label": "中段商品口播", "intervals": [[2248.83, 2433.53]]}
+  }
+}
